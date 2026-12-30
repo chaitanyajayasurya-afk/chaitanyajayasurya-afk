@@ -1,4 +1,4 @@
-# Chaitanya Jayasurya
+[![Chaitanya Jayasurya](./landscape.webp)](https://chaitanyajayasurya-afk.github.io/)
 
 I’m a student at **Amrita Vishwa Vidyapeetham, Coimbatore**. I build data pipelines and simulate control systems.
 
